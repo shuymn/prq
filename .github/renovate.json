@@ -4,9 +4,6 @@
   "constraints": {
     "pnpm": "12"
   },
-  "mise": {
-    "enabled": false
-  },
   "packageRules": [
     {
       "description": "One pull request for every stable minor and patch update, which the shared preset automerges",
