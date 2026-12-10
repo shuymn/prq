@@ -20,10 +20,12 @@ platform decisions: `docs/decisions.md`; the UI design: `design/README.md`; host
   settings file, `packages/server/.dev.vars`, is written only by `pnpm run dev-vars write [--window <tokens>]` in
   `packages/cli`, from the owner's secrets directory, and deleted only by `pnpm run dev-vars remove`; `pnpm run
   dev-vars status` names the variables it sets. No command prints a value but the window `write` reports
-  (`packages/cli/src/test/dev-vars.ts`).
+  (`packages/cli/src/test/dev-vars.ts`). `check:skills` with a pull request runs its smoke at the window `.dev.vars`
+  sets, so write it without `--window` for that check.
 - These reach the real deployment or accounts and are the host's to run (`docs/operations.md`): `pnpm run
-  check:deployed` in `packages/cli`, and `pnpm run secrets status|put`, `pnpm run deploy`, `pnpm run first-deploy` and
-  `pnpm run setup` in `packages/server`.
+  check:deployed` in `packages/cli`, which checks the real deployment that `PRQ_URL` names, and `pnpm run secrets
+  status|put`, `pnpm run deploy`, `pnpm run first-deploy` and `pnpm run setup` in `packages/server`. `setup
+  repository|rehearsal` runs the publisher's steps, only when named (`docs/operations.md`, First deploy, step 1).
 - Repository settings live in `.github/infra.yaml`: `mise exec -- gh-infra plan .github/infra.yaml` shows what would
   change, and `mise exec -- gh-infra apply .github/infra.yaml` applies it once the owner approves.
 
@@ -32,6 +34,7 @@ platform decisions: `docs/decisions.md`; the UI design: `design/README.md`; host
 - A package extends `tsconfig.base.json` and takes its versions from the pnpm catalog (`catalog:`).
 - Worker bindings are declared by hand in `packages/server/src/env.d.ts` as `wrangler.jsonc` gains them, in place of
   `wrangler types` output.
+- A dependency build script runs only once reviewed into `allowBuilds` (`pnpm-workspace.yaml`).
 
 ## Rules
 
@@ -50,6 +53,7 @@ platform decisions: `docs/decisions.md`; the UI design: `design/README.md`; host
 
 ## Commits and pull requests
 
-- Commit subjects use Conventional Commits. A commit message has no footer: commitlint fails a body line it parses as a
-  footer token, such as a wrapped line starting with `word:` or a `Closes #5` (pull request bodies close issues), and a
-  breaking change uses `!` in the subject. Commits are signed.
+- Commit subjects use Conventional Commits (the mise-update bot's "Update mise tools" is the exception). A commit
+  message has no footer: commitlint fails a body line it parses as a footer token, such as a wrapped line starting with
+  `word:` or a `Closes #5` (pull request bodies close issues), and a breaking change uses `!` in the subject. Commits
+  are signed.
