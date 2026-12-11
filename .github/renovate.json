@@ -45,7 +45,5 @@
       "matchPackageNames": ["lefthook"],
       "allowedVersions": "!/^2\\.2\\.2$/"
     }
-  ],
-  "separateMultipleMinor": false,
-  "separateMinorPatch": false
+  ]
 }
