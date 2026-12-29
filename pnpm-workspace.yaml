@@ -69,10 +69,10 @@ catalog:
   # Tests and TypeScript; fast-check generates the interleavings of the head reconciliation's oracle test.
   fast-check: 4.10.2
   typescript: 7.0.2
-  vitest: 5.1.0
+  vitest: 5.1.2
   # The web UI's client tests: Vitest's browser mode in the machine's Chrome through playwright, and React rendered
   # into it.
-  "@vitest/browser-playwright": 5.1.0
+  "@vitest/browser-playwright": 5.1.2
   vitest-browser-react: 2.3.0
 
   # Node's types on the runtime's major line (mise.toml), so an API newer than Node 24 does not type-check.
