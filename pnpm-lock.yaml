@@ -154,8 +154,8 @@ catalogs:
       specifier: 4.161.0
       version: 4.161.0
     ws:
-      specifier: 8.23.0
-      version: 8.23.0
+      specifier: 8.23.4
+      version: 8.23.4
     yaml:
       specifier: 2.9.1
       version: 2.9.1
@@ -224,7 +224,7 @@ importers:
         version: 4.161.0(@cloudflare/workers-types@5.20261113.1)(@types/node@24.19.2)
       ws:
         specifier: 'catalog:'
-        version: 8.23.0
+        version: 8.23.4
       yaml:
         specifier: 'catalog:'
         version: 2.9.1
@@ -3819,8 +3819,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -5269,7 +5269,7 @@ snapshots:
       sirv: 3.0.2
       tinyrainbow: 3.2.0
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@24.19.2)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-      ws: 8.23.0
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - msw
@@ -7141,7 +7141,7 @@ snapshots:
 
   ws@8.21.0: {}
 
-  ws@8.23.0: {}
+  ws@8.23.4: {}
 
   y18n@5.0.8: {}
 
