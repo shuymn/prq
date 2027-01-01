@@ -67,7 +67,7 @@ catalog:
   playwright: 1.65.1
 
   # Tests and TypeScript; fast-check generates the interleavings of the head reconciliation's oracle test.
-  fast-check: 4.10.2
+  fast-check: 5.0.1
   typescript: 7.0.2
   vitest: 5.1.2
   # The web UI's client tests: Vitest's browser mode in the machine's Chrome through playwright, and React rendered
