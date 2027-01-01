@@ -76,7 +76,7 @@ catalog:
   vitest-browser-react: 2.3.0
 
   # Node's types on the runtime's major line (mise.toml), so an API newer than Node 24 does not type-check.
-  "@types/node": 24.19.2
+  "@types/node": 26.6.12
   # The CLI's test harness, which runs the Worker (the version the vitest plugin resolves), and the server's secrets
   # command, which puts the production secrets on the Worker.
   wrangler: 4.161.0
