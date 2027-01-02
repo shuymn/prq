@@ -48,7 +48,7 @@ jobs:
 
       # Node alone: the release check uses only its built-ins, git and gh, so it runs before any install.
       - name: Set up mise
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           install_args: node
           cache: false
@@ -154,7 +154,7 @@ jobs:
 
       # The tools mise.lock pins, by their checksums; no cache, so nothing restored from another run takes their place.
       - name: Set up mise
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           install_args: node pnpm bun
           cache: false
