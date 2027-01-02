@@ -12,24 +12,24 @@ catalog:
   # and request validation with them.
   "@hono/valibot-validator": 0.6.2
   "@octokit/webhooks-methods": 6.0.0
-  hono: 4.13.26
-  jose: 6.2.17
-  valibot: 1.5.0
+  hono: 4.13.28
+  jose: 6.3.1
+  valibot: 1.6.0
 
   # The Durable Objects: the Agents SDK (Hub), its chat agent (PrSession) and the AI SDK message types it stores.
   "@cloudflare/ai-chat": 0.12.2
   agents: 0.33.0
-  ai: 7.0.172
+  ai: 7.1.23
   # The cloud agent's model: any provider with an OpenAI-compatible chat completions API.
-  "@ai-sdk/openai-compatible": 3.0.92
+  "@ai-sdk/openai-compatible": 3.0.112
   # The cloud agent's tools take valibot schemas as their input schemas; to-json-schema is the adapter's peer, which
   # turns them into the JSON Schema the provider is sent.
-  "@ai-sdk/valibot": 3.0.81
-  "@valibot/to-json-schema": 1.8.0
+  "@ai-sdk/valibot": 3.0.99
+  "@valibot/to-json-schema": 1.8.1
   # The GitHub App: installation tokens (the App's JWT signed by auth-app's own signer), and the REST reads made with
   # them.
   "@octokit/auth-app": 8.3.1
-  "@octokit/request": 10.0.16
+  "@octokit/request": 10.0.19
   universal-github-app-jwt: 2.2.2
   # Skill registration: a SKILL.md's frontmatter is YAML, read with aliases refused; and the confirm's blob reads, at
   # most six at a time (the Workers limit on simultaneous outgoing connections), the queued ones dropped at the first
@@ -42,33 +42,33 @@ catalog:
 
   # The web UI (packages/server/src/client): React, built by Vite into Workers Static Assets; the design tokens turned
   # into CSS custom properties by Style Dictionary at build; Inter and JetBrains Mono self-hosted.
-  "@fontsource/inter": 5.3.0
-  "@fontsource/jetbrains-mono": 5.3.0
+  "@fontsource/inter": 5.3.2
+  "@fontsource/jetbrains-mono": 5.3.1
   # The icons the components show: GitHub's Octicons as React components.
-  "@primer/octicons-react": 19.42.0
+  "@primer/octicons-react": 19.44.0
   # A pull request's conversation: the Agents SDK's chat hook (agents/chat/react) runs on the AI SDK's React binding,
   # the release built on the same ai version as the server; summaries and answers rendered from Markdown with GitHub's
   # extensions (tables, task lists, autolinks) and without raw HTML.
-  "@ai-sdk/react": 4.0.176
+  "@ai-sdk/react": 4.0.219
   react-markdown: 10.1.0
   remark-gfm: 4.0.1
   # The AI SDK validates the chat's chunks with zod: the page turns on zod's jitless setting, so that zod never probes
   # for eval, which the page's Trusted Types policy blocks and reports.
-  zod: 4.6.6
-  "@types/react": 19.3.0
+  zod: 4.6.7
+  "@types/react": 19.3.4
   "@types/react-dom": 19.3.0
-  "@vitejs/plugin-react": 6.3.0
+  "@vitejs/plugin-react": 6.4.0
   react: 19.3.1
   react-dom: 19.3.1
-  style-dictionary: 5.8.0
-  vite: 8.3.8
+  style-dictionary: 5.8.1
+  vite: 8.4.6
   # The machine's Chrome, driven for the UI's browser check and to render the favicon's rasters; no browser is
   # downloaded.
-  playwright: 1.65.1
+  playwright: 1.66.1
 
   # Tests and TypeScript; fast-check generates the interleavings of the head reconciliation's oracle test.
-  fast-check: 4.10.2
-  typescript: 7.0.2
+  fast-check: 4.11.1
+  typescript: 7.1.2
   vitest: 5.1.2
   # The web UI's client tests: Vitest's browser mode in the machine's Chrome through playwright, and React rendered
   # into it.
@@ -76,27 +76,27 @@ catalog:
   vitest-browser-react: 2.3.0
 
   # Node's types on the runtime's major line (mise.toml), so an API newer than Node 24 does not type-check.
-  "@types/node": 24.19.2
+  "@types/node": 24.19.5
   # The CLI's test harness, which runs the Worker (the version the vitest plugin resolves), and the server's secrets
   # command, which puts the production secrets on the Worker.
   wrangler: 4.161.0
   # What the deploy refuses to run in: an environment wrangler takes as CI, by the ci-info it bundles (this version).
-  ci-info: 4.4.0
+  ci-info: 4.5.0
   # The deployed checks' WebSockets: unlike Node's own WebSocket, ws gives a refused handshake's HTTP response.
   "@types/ws": 8.18.2
   ws: 8.23.4
 
   # Lint, format, unused files, dependencies and exports (knip.jsonc), commit messages, and the Git hooks.
-  "@commitlint/cli": 21.2.4
-  "@commitlint/config-conventional": 21.2.4
-  knip: 6.45.1
+  "@commitlint/cli": 21.3.0
+  "@commitlint/config-conventional": 21.3.0
+  knip: 6.59.0
   # 2.2.2 was published without the provenance earlier releases carry; trustPolicy refuses it (.github/renovate.json).
-  lefthook: 2.2.1
+  lefthook: 2.3.3
   oxfmt: 0.78.0
   oxlint: 1.93.0
   oxlint-tsgolint: 7.0.2007
   # The UI's stylesheets: raw colors, sizes and fonts refused in favour of the design tokens (stylelint.config.mjs).
-  stylelint: 18.0.0
+  stylelint: 18.3.0
 
 # Dependency build scripts, each reviewed: none runs. esbuild, lefthook and workerd take their platform binaries from
 # optionalDependencies; core-js-pure's postinstall only prints a funding message.

@@ -4,7 +4,7 @@
 # The runtime's umask for an exec is not guaranteed (0000 under local Docker), so the image sets it where root writes
 # under /workspace: git through the wrapper first on PATH (container/git), the ready token's shell and the runner set
 # their own, and /workspace is made here with mode 0755.
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 ENV PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 RUN apk add --no-cache git ca-certificates python3 \
   && adduser -D -H -s /sbin/nologin skill \
