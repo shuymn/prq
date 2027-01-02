@@ -10,15 +10,15 @@ catalog:
 
   # The Worker: routing, the Access JWT check, the webhook signature check, the schemas shared through @prq/protocol,
   # and request validation with them.
-  "@hono/valibot-validator": 0.6.2
+  "@hono/valibot-validator": 0.6.3
   "@octokit/webhooks-methods": 6.0.0
   hono: 4.13.26
   jose: 6.2.17
   valibot: 1.5.0
 
   # The Durable Objects: the Agents SDK (Hub), its chat agent (PrSession) and the AI SDK message types it stores.
-  "@cloudflare/ai-chat": 0.12.2
-  agents: 0.33.0
+  "@cloudflare/ai-chat": 0.13.1
+  agents: 0.39.0
   ai: 7.0.172
   # The cloud agent's model: any provider with an OpenAI-compatible chat completions API.
   "@ai-sdk/openai-compatible": 3.0.92

@@ -16,8 +16,8 @@ catalogs:
       specifier: 3.0.81
       version: 3.0.81
     '@cloudflare/ai-chat':
-      specifier: 0.12.2
-      version: 0.12.2
+      specifier: 0.13.1
+      version: 0.13.1
     '@cloudflare/vitest-plugin':
       specifier: 1.8.1
       version: 1.8.1
@@ -37,8 +37,8 @@ catalogs:
       specifier: 5.3.0
       version: 5.3.0
     '@hono/valibot-validator':
-      specifier: 0.6.2
-      version: 0.6.2
+      specifier: 0.6.3
+      version: 0.6.3
     '@octokit/auth-app':
       specifier: 8.3.1
       version: 8.3.1
@@ -73,8 +73,8 @@ catalogs:
       specifier: 5.1.2
       version: 5.1.2
     agents:
-      specifier: 0.33.0
-      version: 0.33.0
+      specifier: 0.39.0
+      version: 0.39.0
     ai:
       specifier: 7.0.172
       version: 7.0.172
@@ -252,7 +252,7 @@ importers:
         version: 3.0.81(@valibot/to-json-schema@1.8.0(valibot@1.5.0(typescript@7.0.2)))(valibot@1.5.0(typescript@7.0.2))(zod@4.6.6)
       '@cloudflare/ai-chat':
         specifier: 'catalog:'
-        version: 0.12.2(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(agents@0.33.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6))(ai@7.0.172(zod@4.6.6))(react@19.3.1)
+        version: 0.13.1(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(agents@0.39.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6))(ai@7.0.172(zod@4.6.6))(react@19.3.1)
       '@fontsource/inter':
         specifier: 'catalog:'
         version: 5.3.0
@@ -261,7 +261,7 @@ importers:
         version: 5.3.0
       '@hono/valibot-validator':
         specifier: 'catalog:'
-        version: 0.6.2(hono@4.13.26)(valibot@1.5.0(typescript@7.0.2))
+        version: 0.6.3(hono@4.13.26)(valibot@1.5.0(typescript@7.0.2))
       '@octokit/auth-app':
         specifier: 'catalog:'
         version: 8.3.1
@@ -282,7 +282,7 @@ importers:
         version: 1.8.0(valibot@1.5.0(typescript@7.0.2))
       agents:
         specifier: 'catalog:'
-        version: 0.33.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6)
+        version: 0.39.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6)
       ai:
         specifier: 'catalog:'
         version: 7.0.172(zod@4.6.6)
@@ -549,11 +549,11 @@ packages:
   '@cfworker/json-schema@4.1.6':
     resolution: {integrity: sha512-YzVGTHXf4bzlyAL5KAvHYCdNbbt6zM5cYkAgxqxQPDQM6aZ4ShIIN5yJ+6q7YeonnevxT8k/LmD2tJi/jOiKkg==}
 
-  '@cloudflare/ai-chat@0.12.2':
-    resolution: {integrity: sha512-LqS/jX+uOewhIdnOt9Yrd1t92xUvSuxBYcmbP11lvg2wYmpKm0p0mOFP0ieiRQj1bRFVkcPiHgDn+UXwga841Q==}
+  '@cloudflare/ai-chat@0.13.1':
+    resolution: {integrity: sha512-g6zEyQIVflvJQy6pjRPadEP/1f8tmBekVlT/uU9BDi0lnBxcQD9THT4ll1yvms29VXf6EkNW02UP6JC5/Ozgww==}
     peerDependencies:
       '@ai-sdk/react': ^3.0.0 || ^4.0.0
-      agents: '>=0.25.0 <1.0.0'
+      agents: '>=0.37.0 <1.0.0'
       ai: ^6.0.0 || ^7.0.0
       react: ^19.0.0
     peerDependenciesMeta:
@@ -929,8 +929,8 @@ packages:
   '@fontsource/jetbrains-mono@5.3.0':
     resolution: {integrity: sha512-fqDfB5I9f1p1TV486aUgB9t8zP84P0O1FtQR5Ol9vjwPy+S+EIGlVYm1cvj2W5shcZMTg2nZFdVMoH5wFu8a1A==}
 
-  '@hono/valibot-validator@0.6.2':
-    resolution: {integrity: sha512-glBQW4okjgX4iabeaQXqwa79aGuZovxHMZTuWyCnoWyWH6v0z06OKnwvnHygZaIEeOgtXB29aCzIqQTUhU5yvg==}
+  '@hono/valibot-validator@0.6.3':
+    resolution: {integrity: sha512-deqZCCvP4xrI0f+1otHc0ZoaQthWXJq8hzDFhRYYDfk+h7ErlNmFqMjImKlc7XH2GoeoTMVYzUYwCsprACSA+A==}
     peerDependencies:
       hono: '>=3.9.0'
       valibot: ^1.0.0 || ^1.0.0-beta.4 || ^1.0.0-rc
@@ -2207,22 +2207,23 @@ packages:
     resolution: {integrity: sha512-oNRqUuU1XFu6G5d7Z0jufJ9dS9WteO0xiU/PNxsUrb4itZCsSbn191jpJzU00Gmc6S680X3DPZeF5EV4zAEMAg==}
     engines: {bun: '>=0.7.0', deno: '>=1.0.0', node: '>=18.0.0'}
 
-  agents@0.33.0:
-    resolution: {integrity: sha512-P6z56NXpYRXHuC1qkMakZBGpZo5btD5478X2AiEplPsTb4DPkYnkMfPt6H3Pv6vRR5mVKIgbvFzpdu24x9wiAA==}
+  agents@0.39.0:
+    resolution: {integrity: sha512-TT2/uahUuufwFlZssLbckF0RQfjpRvW7SZIm41xYC1LSKOPtkE49qN7zXDqCkLFnG7lVPqlwWv32yEIcwFkzXA==}
     hasBin: true
     peerDependencies:
-      '@ai-sdk/provider': ^4.0.0
+      '@ai-sdk/provider': ^4.0.22
       '@ai-sdk/react': ^3.0.0 || ^4.0.0
       '@cloudflare/codemode': '>=0.5.0'
-      '@earendil-works/chord': ~1.5.0
-      '@earendil-works/pi-ai': ~1.5.0
-      '@earendil-works/pi-durable': ~1.5.0
-      '@earendil-works/pi-schema': ~1.5.0
-      '@modelcontextprotocol/client': 2.4.0
-      '@modelcontextprotocol/sdk': 1.32.2
-      '@modelcontextprotocol/server': 2.4.0
-      '@opencode/plugin': ^2.0.24
-      '@opencode/sdk': ^2.0.24
+      '@earendil-works/chord': ~1.11.0 || ~1.12.0
+      '@earendil-works/pi-ai': ~1.11.0 || ~1.12.0
+      '@earendil-works/pi-durable': ~1.11.0 || ~1.12.0
+      '@earendil-works/pi-schema': ~1.11.0 || ~1.12.0
+      '@earendil-works/pi-telemetry': ~1.11.0 || ~1.12.0
+      '@modelcontextprotocol/client': ^2.4.0
+      '@modelcontextprotocol/sdk': 1.32.3
+      '@modelcontextprotocol/server': ^2.4.0
+      '@opencode/plugin': ^2.2.3
+      '@opencode/sdk': ^2.2.3
       '@tanstack/ai': '>=0.10.2 <2.0.0'
       '@x402/core': ^2.0.0
       '@x402/evm': ^2.0.0
@@ -2246,6 +2247,8 @@ packages:
       '@earendil-works/pi-durable':
         optional: true
       '@earendil-works/pi-schema':
+        optional: true
+      '@earendil-works/pi-telemetry':
         optional: true
       '@modelcontextprotocol/sdk':
         optional: true
@@ -2505,6 +2508,9 @@ packages:
 
   devlop@1.1.0:
     resolution: {integrity: sha512-RWmIqhcFf1lRYBvNmr7qTNuyCt/7/ns2jbpp1+PalgE/rDQcBT0fioSMUpJ93irlUhC5hrg4cYqe6U+0ImW0rA==}
+
+  devtools-protocol@0.0.1752859:
+    resolution: {integrity: sha512-3W50vDp/n5eDCw6ibWNwGgzslPVoUp5/y4JZgf2e1X4nrEJCaa3tig9LcL50ZkMdVwtMWKKGGKt7cp8FO3DR8g==}
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -4095,9 +4101,9 @@ snapshots:
 
   '@cfworker/json-schema@4.1.6': {}
 
-  '@cloudflare/ai-chat@0.12.2(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(agents@0.33.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6))(ai@7.0.172(zod@4.6.6))(react@19.3.1)':
+  '@cloudflare/ai-chat@0.13.1(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(agents@0.39.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6))(ai@7.0.172(zod@4.6.6))(react@19.3.1)':
     dependencies:
-      agents: 0.33.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6)
+      agents: 0.39.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6)
       ai: 7.0.172(zod@4.6.6)
       nanoid: 5.1.16
     optionalDependencies:
@@ -4412,7 +4418,7 @@ snapshots:
 
   '@fontsource/jetbrains-mono@5.3.0': {}
 
-  '@hono/valibot-validator@0.6.2(hono@4.13.26)(valibot@1.5.0(typescript@7.0.2))':
+  '@hono/valibot-validator@0.6.3(hono@4.13.26)(valibot@1.5.0(typescript@7.0.2))':
     dependencies:
       hono: 4.13.26
       valibot: 1.5.0(typescript@7.0.2)
@@ -5311,7 +5317,7 @@ snapshots:
 
   '@zip.js/zip.js@2.25.0': {}
 
-  agents@0.33.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6):
+  agents@0.39.0(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.176(react@19.3.1)(zod@4.6.6))(@babel/core@8.1.2)(@babel/runtime@7.29.14)(@modelcontextprotocol/client@2.4.0)(ai@7.0.172(zod@4.6.6))(react@19.3.1)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(zod@4.6.6):
     dependencies:
       '@babel/plugin-proposal-decorators': 8.0.2(@babel/core@8.1.2)
       '@cfworker/json-schema': 4.1.6
@@ -5320,6 +5326,7 @@ snapshots:
       '@rolldown/plugin-babel': 0.2.4(@babel/core@8.1.2)(@babel/runtime@7.29.14)(rolldown@1.2.19)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       capnweb: 0.12.0
       cron-schedule: 6.0.0
+      devtools-protocol: 0.0.1752859
       mimetext: 3.0.28
       nanoid: 5.1.16
       partysocket: 1.3.0(react@19.3.1)
@@ -5543,6 +5550,8 @@ snapshots:
   devlop@1.1.0:
     dependencies:
       dequal: 2.0.3
+
+  devtools-protocol@0.0.1752859: {}
 
   dunder-proto@1.0.1:
     dependencies:
