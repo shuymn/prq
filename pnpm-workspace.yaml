@@ -42,8 +42,8 @@ catalog:
 
   # The web UI (packages/server/src/client): React, built by Vite into Workers Static Assets; the design tokens turned
   # into CSS custom properties by Style Dictionary at build; Inter and JetBrains Mono self-hosted.
-  "@fontsource/inter": 5.3.0
-  "@fontsource/jetbrains-mono": 5.3.0
+  "@fontsource/inter": 6.0.2
+  "@fontsource/jetbrains-mono": 6.0.2
   # The icons the components show: GitHub's Octicons as React components.
   "@primer/octicons-react": 19.42.0
   # A pull request's conversation: the Agents SDK's chat hook (agents/chat/react) runs on the AI SDK's React binding,
